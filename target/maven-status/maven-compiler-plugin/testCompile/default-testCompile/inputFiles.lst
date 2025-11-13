@@ -1,1 +1,4 @@
+/home/prakashayush/projects/mqs/src/test/java/com/mqs/consumer/RabbitMQConsumerTest.java
 /home/prakashayush/projects/mqs/src/test/java/com/mqs/consumer/KafkaConsumerTest.java
+/home/prakashayush/projects/mqs/src/test/java/com/mqs/consumer/AbstractQueueConsumerTest.java
+/home/prakashayush/projects/mqs/src/test/java/com/mqs/consumer/SQSConsumerTest.java

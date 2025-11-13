@@ -2,5 +2,4 @@ com/mqs/consumer/AbstractQueueConsumer.class
 com/mqs/consumer/RabbitMQConsumer.class
 com/mqs/consumer/KafkaConsumer.class
 com/mqs/consumer/QueueConsumer.class
-com/mqs/MessageQueueConsumerApplication.class
 com/mqs/consumer/SQSConsumer.class

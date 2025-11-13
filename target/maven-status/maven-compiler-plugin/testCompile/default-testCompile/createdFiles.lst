@@ -1,1 +1,4 @@
+com/mqs/consumer/SQSConsumerTest.class
 com/mqs/consumer/KafkaConsumerTest.class
+com/mqs/consumer/AbstractQueueConsumerTest.class
+com/mqs/consumer/RabbitMQConsumerTest.class

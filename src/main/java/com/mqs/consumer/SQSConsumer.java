@@ -1,3 +1,4 @@
+
 package com.mqs.consumer;
 
 import org.springframework.stereotype.Component;
@@ -31,5 +32,15 @@ public class SQSConsumer extends AbstractQueueConsumer {
     public void acknowledge(Object message) {
         logger.info("SQS message acknowledged: {}", message);
         // Implement SQS message deletion if needed
+    }
+
+    @Override
+    public void retry(Object message, int attempt) {
+        super.retry(message, attempt);
+    }
+
+    @Override
+    public void handleDeadLetter(Object message) {
+        super.handleDeadLetter(message);
     }
 }

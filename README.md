@@ -42,8 +42,21 @@ private KafkaConsumer kafkaConsumer;
 
 You can also extend `AbstractQueueConsumer` to implement custom logic for your queues.
 
-## Features
 
+## External Libraries Used
+
+This project uses the following major external libraries:
+
+- **Spring Boot** (`spring-boot-starter`, `spring-boot-starter-actuator`, `spring-boot-starter-amqp`, `spring-boot-starter-test`): Core framework for building and testing microservices, including RabbitMQ and application monitoring.
+- **Spring Kafka** (`spring-kafka`, `spring-kafka-test`): Kafka integration and testing support.
+- **Apache Kafka Clients** (`kafka-clients`): Native Kafka client library for message consumption.
+- **AWS SDK for Java v2** (`software.amazon.awssdk:sqs`): AWS SQS client for queue integration.
+- **SLF4J** (`slf4j-api`): Logging abstraction used throughout the project.
+- **JUnit Jupiter** (`junit-jupiter`): Unit testing framework (JUnit 5).
+- **AssertJ** (`assertj-core`): Fluent assertions for unit tests.
+- **Mockito**: Used for mocking in unit tests (transitive dependency via Spring Boot Starter Test).
+
+All library versions are kept up to date in the `pom.xml` for compatibility and security.
 - Supports RabbitMQ, Kafka, and AWS SQS
 - Asynchronous message processing
 - Retry and acknowledgment mechanisms
@@ -209,14 +222,23 @@ public class SQSConsumer extends AbstractQueueConsumer {
    </dependency>
    ```
 
-## How to Test
 
-1. Add unit tests in `src/test/java/com/mqs/consumer/` using JUnit and Mockito.
-2. Run tests with:
+## Test Coverage
 
-   ```bash
-   mvn test
-   ```
+Unit tests are provided for all key features and consumers:
+
+- **KafkaConsumerTest**: Verifies message consumption, retry logic, DLQ handling, and ConsumerRecord processing for Kafka.
+- **RabbitMQConsumerTest**: Verifies acknowledgment, retry, and DLQ handling for RabbitMQ.
+- **SQSConsumerTest**: Verifies acknowledgment, retry, DLQ handling, and SQS message consumption logic.
+- **AbstractQueueConsumerTest**: Verifies retry and DLQ logic for the abstract base class.
+
+All tests use JUnit 5, AssertJ, and Mockito for mocking and assertions. To run all tests:
+
+```bash
+mvn test
+```
+
+If you add new consumers or features, create corresponding test classes in `src/test/java/com/mqs/consumer/`.
 
 ## Extending the Service
 

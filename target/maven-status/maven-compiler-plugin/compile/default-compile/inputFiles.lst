@@ -1,6 +1,5 @@
 /home/prakashayush/projects/mqs/src/main/java/com/mqs/consumer/AbstractQueueConsumer.java
 /home/prakashayush/projects/mqs/src/main/java/com/mqs/consumer/SQSConsumer.java
-/home/prakashayush/projects/mqs/src/main/java/com/mqs/MessageQueueConsumerApplication.java
 /home/prakashayush/projects/mqs/src/main/java/com/mqs/consumer/KafkaConsumer.java
 /home/prakashayush/projects/mqs/src/main/java/com/mqs/consumer/RabbitMQConsumer.java
 /home/prakashayush/projects/mqs/src/main/java/com/mqs/consumer/QueueConsumer.java
